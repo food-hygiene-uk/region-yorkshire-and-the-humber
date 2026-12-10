@@ -19,7 +19,7 @@
     
   </script>
   <style>
-    html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
+    @property --motion{syntax:"reduce | no-preference";inherits:true;initial-value:reduce}@property --primary-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --teal{syntax:"<color>";inherits:true;initial-value:#f1d}@property --grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --cta-default{syntax:"<color>";inherits:true;initial-value:#f1d}@property --body-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-rule-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --background-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-border{syntax:"<color>";inherits:true;initial-value:#f1d}@property --heading-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --card-link-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --box-shadow{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-hover{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --button-cta-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-bg-hover{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color-hover{syntax:"<color>";inherits:true;initial-value:#f1d}html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
     in oklab,
     var(--hygiene-green) 50%,
     #fff 50%
@@ -122,8 +122,8 @@
           <div itemprop="servesCuisine">School/college/university</div>
 
           <h2>Rating</h2>
-          <div>Awaiting Inspection</div>
-          <img src="/images/fhrs/fhrs_awaitinginspection_en-gb.svg" alt="Food Hygiene Rating: Awaiting Inspection" class="rating-image" itemprop="image">
+          <div>5 - Very Good</div>
+          <img src="/images/fhrs/fhrs_5_en-gb.svg" alt="Food Hygiene Rating: 5 - Very Good" class="rating-image" itemprop="image">
 
           <h2>Address</h2>
           <div class="component-address-maxa0a" data-suffix="maxa0a">
@@ -152,7 +152,38 @@
             <a href="https://geohack.toolforge.org/geohack.php?title=Caterlink%20at%20Co-op%20Academy%20Grange%20%26%20Southfield&params=53.774033_N_-1.777358_E_type:landmark_dim:20" target="_blank" rel="noopener noreferrer" class="map-link">View larger map</a>
           </div>
 
+          <h2>Date Last Inspected</h2>
+          <time datetime="2026-12-04" itemprop="fhrsRatingDate">4 December 2026</time>
 
+          <h2>Inspection Results</h2>
+          <table class="scores">
+            <thead>
+              <th>Category</th>
+              <th>Simple Score</th>
+              <th>Meaning</th>
+              <th>Explanation</th>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="title">Hygiene</td>
+                <td class="subscore">5 out of 6</td>
+                <td class="score">Good</td>
+                <td>Good standard of compliance with statutory obligations and industry codes of recommended practice* with only minor contraventions.</td>
+              </tr>
+              <tr>
+                <td class="title">Structural</td>
+                <td class="subscore">5 out of 6</td>
+                <td class="score">Good</td>
+                <td>Good standard of compliance with statutory obligations and industry codes of recommended practice with only minor contraventions.</td>
+              </tr>
+              <tr>
+                <td class="title">Confidence in Management</td>
+                <td class="subscore">5 out of 5</td>
+                <td class="score">Very good</td>
+                <td>Excellent record of compliance.<br>Food safety advice available inhouse or access to, and use of, technical advice from a Primary Authority or Home Authority, trade associations and/or from Guides to Good Practice or assurance schemes commensurate with type of business.<br>Food Business Operator/Manager knowledgeable and competent.<br>Has effective self checks with satisfactory documented food safety management procedures commensurate with type of business, and may have external audit processes in place.<br>Audit by Competent Authority confirms good compliance with food safety procedures.</td>
+              </tr>
+            </tbody>
+          </table>
 
           <h2>Local Authority</h2>
           <div itemprop="department" itemscope itemtype="https://schema.org/GovernmentOrganization">
